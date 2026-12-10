@@ -4,7 +4,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/hostCore"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/hostCore"
 	"github.com/stretchr/testify/require"
 )
 

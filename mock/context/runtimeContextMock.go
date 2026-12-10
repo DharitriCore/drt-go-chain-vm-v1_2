@@ -2,8 +2,8 @@ package mock
 
 import (
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 var _ vmhost.RuntimeContext = (*RuntimeContextMock)(nil)

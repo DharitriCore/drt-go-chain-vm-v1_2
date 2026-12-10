@@ -9,14 +9,14 @@ import (
 
 	"github.com/DharitriCore/drt-go-chain-core/core"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/crypto/factory"
-	contextmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/context"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/cryptoapi"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/vmhooks"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/crypto/factory"
+	contextmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/context"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/cryptoapi"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/vmhooks"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 	"github.com/stretchr/testify/require"
 )
 

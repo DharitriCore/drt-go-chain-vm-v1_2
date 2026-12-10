@@ -1,7 +1,7 @@
 package scencontroller
 
 import (
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
 )
 
 // NewDefaultFileResolver yields a new DefaultFileResolver instance.

@@ -3,7 +3,7 @@ package orderedjson2kast
 import (
 	"path/filepath"
 
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 // ProcessCodeFunc represents a callback to assemble the code in the test

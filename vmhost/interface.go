@@ -7,9 +7,9 @@ import (
 	"github.com/DharitriCore/drt-go-chain-core/data/dcdt"
 	"github.com/DharitriCore/drt-go-chain-core/data/vm"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/crypto"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/crypto"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 // StateStack defines the functionality for working with a state stack

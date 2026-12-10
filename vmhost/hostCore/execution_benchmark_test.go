@@ -9,9 +9,9 @@ import (
 	"github.com/DharitriCore/drt-go-chain-core/core"
 	"github.com/DharitriCore/drt-go-chain-core/data/vm"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/mock"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/mock"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 	"github.com/stretchr/testify/require"
 )
 

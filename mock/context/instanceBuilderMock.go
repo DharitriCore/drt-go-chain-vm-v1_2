@@ -2,8 +2,8 @@ package mock
 
 import (
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 // InstanceBuilderMock can be passed to RuntimeContext as an InstanceBuilder to

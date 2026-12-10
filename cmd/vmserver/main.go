@@ -4,7 +4,7 @@ import (
 	"os"
 
 	logger "github.com/DharitriCore/drt-go-chain-logger"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmserver"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmserver"
 )
 
 var log = logger.GetOrCreate("vmserver")

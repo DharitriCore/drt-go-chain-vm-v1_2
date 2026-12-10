@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 func jsonToKastOrdered(j oj.OJsonObject) string {

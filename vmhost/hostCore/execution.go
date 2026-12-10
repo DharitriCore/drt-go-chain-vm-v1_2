@@ -11,8 +11,8 @@ import (
 	"github.com/DharitriCore/drt-go-chain-core/data/vm"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
 	"github.com/DharitriCore/drt-go-chain-vm-common/parsers"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/math"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/math"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 )
 
 func (host *vmHost) doRunSmartContractCreate(input *vmcommon.ContractCreateInput) *vmcommon.VMOutput {

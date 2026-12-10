@@ -3,8 +3,8 @@ package scenjsonparse
 import (
 	"errors"
 
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 func (p *Parser) processStringList(obj interface{}) ([]string, error) {

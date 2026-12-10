@@ -8,8 +8,8 @@ import (
 	"strings"
 
 	twos "github.com/DharitriCore/drt-go-bigint/twos-complement"
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 var strPrefixes = []string{"str:", "``", "''"}

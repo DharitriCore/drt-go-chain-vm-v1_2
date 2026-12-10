@@ -1,7 +1,7 @@
 package mock
 
 import (
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 // InstanceMock is a mock for Wasmer instances; it allows creating mock smart

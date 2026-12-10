@@ -1,7 +1,7 @@
 package hostCore
 
 import (
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 )
 
 func (host *vmHost) handleBreakpointIfAny(executionErr error) error {

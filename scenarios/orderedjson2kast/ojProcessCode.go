@@ -1,7 +1,7 @@
 package orderedjson2kast
 
 import (
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 func processTestCode(jobj oj.OJsonObject, testPath string, processCodeCallback ProcessCodeFunc) {

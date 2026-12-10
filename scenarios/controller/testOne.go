@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	mjwrite "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/write"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	mjwrite "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/write"
 )
 
 // RunSingleJSONTest parses and prepares test, then calls testCallback.

@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	ei "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/expression/interpreter"
+	ei "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/expression/interpreter"
 )
 
 type ExprReconstructorHint uint64

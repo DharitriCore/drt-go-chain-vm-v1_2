@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmserver"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmserver"
 	"github.com/urfave/cli"
 )
 

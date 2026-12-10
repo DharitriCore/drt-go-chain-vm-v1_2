@@ -5,8 +5,8 @@ import (
 
 	"github.com/DharitriCore/drt-go-chain-core/data/vm"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 )
 
 var _ vmhost.OutputContext = (*OutputContextMock)(nil)

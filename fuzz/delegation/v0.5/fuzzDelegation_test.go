@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	fuzzutil "github.com/DharitriCore/mx-chain-vm-v1_2-go/fuzz/util"
-	mc "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/controller"
+	fuzzutil "github.com/DharitriCore/drt-go-chain-vm-v1_2/fuzz/util"
+	mc "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/controller"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

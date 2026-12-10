@@ -7,10 +7,10 @@ import (
 	"testing"
 
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
-	contextmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/context"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
+	contextmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/context"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 	"github.com/stretchr/testify/require"
 )
 

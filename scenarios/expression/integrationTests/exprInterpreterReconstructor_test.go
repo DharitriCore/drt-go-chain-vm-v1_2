@@ -4,10 +4,10 @@ import (
 	"encoding/hex"
 	"testing"
 
-	mei "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/expression/interpreter"
-	mer "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/expression/reconstructor"
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	mei "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/expression/interpreter"
+	mer "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/expression/reconstructor"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 	"github.com/stretchr/testify/require"
 )
 

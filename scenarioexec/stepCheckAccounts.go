@@ -7,10 +7,10 @@ import (
 	"math/big"
 
 	"github.com/DharitriCore/drt-go-chain-core/data/dcdt"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	er "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/expression/reconstructor"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	er "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/expression/reconstructor"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 // ExecuteCheckStateStep executes a CheckStateStep defined by the current scenario.

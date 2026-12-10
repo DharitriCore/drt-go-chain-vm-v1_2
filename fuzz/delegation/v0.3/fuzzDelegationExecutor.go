@@ -8,12 +8,12 @@ import (
 	"strings"
 
 	vmi "github.com/DharitriCore/drt-go-chain-vm-common"
-	worldhook "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	am "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarioexec"
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	mjparse "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/parse"
-	mjwrite "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/write"
+	worldhook "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	am "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarioexec"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	mjparse "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/parse"
+	mjwrite "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/write"
 )
 
 type fuzzDelegationExecutor struct {

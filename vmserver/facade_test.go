@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
 	"github.com/stretchr/testify/require"
 )
 

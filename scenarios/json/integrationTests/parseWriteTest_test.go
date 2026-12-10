@@ -5,9 +5,9 @@ import (
 	"os"
 	"testing"
 
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
-	mjparse "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/parse"
-	mjwrite "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/write"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
+	mjparse "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/parse"
+	mjwrite "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/write"
 	"github.com/stretchr/testify/require"
 )
 

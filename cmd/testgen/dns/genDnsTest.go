@@ -7,10 +7,10 @@ import (
 	"os"
 	"path/filepath"
 
-	mc "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/controller"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	mjparse "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/parse"
-	mjwrite "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/write"
+	mc "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/controller"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	mjparse "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/parse"
+	mjwrite "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/write"
 )
 
 func getTestRoot() string {

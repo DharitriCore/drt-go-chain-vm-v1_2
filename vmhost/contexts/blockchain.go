@@ -5,7 +5,7 @@ import (
 
 	"github.com/DharitriCore/drt-go-chain-core/data/dcdt"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 )
 
 type blockchainContext struct {

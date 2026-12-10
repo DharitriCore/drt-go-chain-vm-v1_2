@@ -9,7 +9,7 @@ import (
 
 	"github.com/DharitriCore/drt-go-chain-core/data/vm"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
 )
 
 func (ae *VMTestExecutor) executeTx(txIndex string, tx *mj.Transaction) (*vmcommon.VMOutput, error) {

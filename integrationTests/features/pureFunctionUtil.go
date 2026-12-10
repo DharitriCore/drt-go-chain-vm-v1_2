@@ -9,12 +9,12 @@ import (
 
 	"github.com/DharitriCore/drt-go-chain-core/core"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/mock"
-	worldhook "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/hostCore"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/mock"
+	worldhook "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/hostCore"
 	"github.com/stretchr/testify/require"
 )
 

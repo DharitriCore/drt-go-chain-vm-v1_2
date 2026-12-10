@@ -3,7 +3,7 @@ package vmserver
 import (
 	"math/big"
 
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
 )
 
 // CreateAccountRequest is a CLI / REST request message

@@ -5,8 +5,8 @@ import (
 	"unicode"
 
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 const noArity = -1

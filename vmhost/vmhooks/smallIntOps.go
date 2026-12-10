@@ -29,8 +29,8 @@ import (
 	"unsafe"
 
 	twos "github.com/DharitriCore/drt-go-bigint/twos-complement"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 // SmallIntImports creates a new wasmer.Imports populated with the small int (int64/uint64) API methods

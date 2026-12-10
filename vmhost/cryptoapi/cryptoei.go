@@ -17,9 +17,9 @@ import "C"
 import (
 	"unsafe"
 
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/math"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/math"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 const blsPublicKeyLength = 96

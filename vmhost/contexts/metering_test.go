@@ -6,9 +6,9 @@ import (
 
 	"github.com/DharitriCore/drt-go-chain-core/data/vm"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
-	contextmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/context"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
+	contextmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/context"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 	"github.com/stretchr/testify/require"
 )
 

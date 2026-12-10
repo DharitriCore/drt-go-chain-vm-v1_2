@@ -8,8 +8,8 @@ import (
 	"github.com/DharitriCore/drt-go-chain-core/data/dcdt"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
 	"github.com/DharitriCore/drt-go-chain-vm-common/builtInFunctions"
-	worldmock "github.com/DharitriCore/mx-chain-vm-v1_2-go/mock/world"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
+	worldmock "github.com/DharitriCore/drt-go-chain-vm-v1_2/mock/world"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
 )
 
 func convertAccount(testAcct *mj.Account) (*worldmock.Account, error) {

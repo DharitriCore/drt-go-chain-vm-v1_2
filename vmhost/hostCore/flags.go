@@ -13,7 +13,7 @@ const (
 	AheadOfTimeGasUsageFlag core.EnableEpochFlag = "AheadOfTimeGasUsageFlag"
 )
 
-// allFlags must have all flags used by mx-chain-vm-v1_2-go in the current version
+// allFlags must have all flags used by drt-go-chain-vm-v1_2 in the current version
 var allFlags = []core.EnableEpochFlag{
 	SCDeployFlag,
 	BuiltInFunctionsFlag,

@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	am "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarioexec"
-	mc "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/controller"
+	am "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarioexec"
+	mc "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/controller"
 )
 
 func resolveArgument(exeDir string, arg string) (string, bool, error) {

@@ -3,7 +3,7 @@ package worldmock
 import (
 	"fmt"
 
-	mei "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/expression/interpreter"
+	mei "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/expression/interpreter"
 )
 
 var numDNSAddresses = uint8(0xFF)

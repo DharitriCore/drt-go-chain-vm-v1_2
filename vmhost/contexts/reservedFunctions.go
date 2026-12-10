@@ -2,7 +2,7 @@ package contexts
 
 import (
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
 )
 
 // reservedFunctions holds the reserved function names

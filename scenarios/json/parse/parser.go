@@ -1,8 +1,8 @@
 package scenjsonparse
 
 import (
-	ei "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/expression/interpreter"
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
+	ei "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/expression/interpreter"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
 )
 
 // Parser performs parsing of both json tests (older) and scenarios (new).

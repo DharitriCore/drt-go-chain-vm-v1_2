@@ -1,4 +1,4 @@
-module github.com/DharitriCore/mx-chain-vm-v1_2-go
+module github.com/DharitriCore/drt-go-chain-vm-v1_2
 
 go 1.26
 

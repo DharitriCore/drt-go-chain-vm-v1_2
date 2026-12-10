@@ -4,7 +4,7 @@ import (
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
 	"github.com/DharitriCore/drt-go-chain-vm-common/builtInFunctions"
 	"github.com/DharitriCore/drt-go-chain-vm-common/mock"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
 )
 
 // WorldMarshalizer is the global marshalizer to be used by the components of

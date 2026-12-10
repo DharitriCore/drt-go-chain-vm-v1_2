@@ -2,7 +2,7 @@ package vmhost
 
 import (
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
 )
 
 const VMVersion = "v1.2"

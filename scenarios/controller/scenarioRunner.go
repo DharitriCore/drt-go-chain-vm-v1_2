@@ -1,9 +1,9 @@
 package scencontroller
 
 import (
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	mjparse "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/parse"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	mjparse "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/parse"
 )
 
 // ScenarioExecutor describes a component that can run a VM scenario.

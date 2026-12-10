@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
 )
 
 // NewAddressMock allows tests to specify what new addresses to generate

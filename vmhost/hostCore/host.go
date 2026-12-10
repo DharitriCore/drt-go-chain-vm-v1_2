@@ -8,14 +8,14 @@ import (
 	"github.com/DharitriCore/drt-go-chain-core/core/check"
 	logger "github.com/DharitriCore/drt-go-chain-logger"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/config"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/crypto"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/crypto/factory"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/contexts"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/cryptoapi"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/vmhost/vmhooks"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/config"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/crypto"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/crypto/factory"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/contexts"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/cryptoapi"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/vmhost/vmhooks"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 var log = logger.GetOrCreate("vm/host")

@@ -5,9 +5,9 @@ import (
 	"math/big"
 
 	vmi "github.com/DharitriCore/drt-go-chain-vm-common"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
-	mjwrite "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/write"
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
+	mjwrite "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/write"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 func checkTxResults(

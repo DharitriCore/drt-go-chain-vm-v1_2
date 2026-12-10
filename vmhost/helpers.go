@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"unsafe"
 
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/crypto"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/math"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/crypto"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/math"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 // Zero is the big integer 0

@@ -2,9 +2,9 @@ package scenarioexec
 
 import (
 	vmi "github.com/DharitriCore/drt-go-chain-vm-common"
-	mc "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/controller"
-	fr "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/fileresolver"
-	mj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/json/model"
+	mc "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/controller"
+	fr "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/fileresolver"
+	mj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/json/model"
 )
 
 // Reset clears state/world.

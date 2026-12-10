@@ -7,7 +7,7 @@ import (
 
 	logger "github.com/DharitriCore/drt-go-chain-logger"
 	vmcommon "github.com/DharitriCore/drt-go-chain-vm-common"
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/crypto/hashing"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/crypto/hashing"
 )
 
 // ErrOperationNotPermitted indicates an operation rejected due to insufficient

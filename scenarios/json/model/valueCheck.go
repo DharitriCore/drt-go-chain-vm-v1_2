@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"math/big"
 
-	oj "github.com/DharitriCore/mx-chain-vm-v1_2-go/scenarios/orderedjson"
+	oj "github.com/DharitriCore/drt-go-chain-vm-v1_2/scenarios/orderedjson"
 )
 
 // JSONCheckBytes holds a byte slice condition.

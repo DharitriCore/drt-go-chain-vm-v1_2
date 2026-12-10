@@ -1,7 +1,7 @@
 package contexts
 
 import (
-	"github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+	"github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 )
 
 type wasmerInstanceBuilder struct {

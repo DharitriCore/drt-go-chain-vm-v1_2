@@ -1,6 +1,6 @@
 package config
 
-import "github.com/DharitriCore/mx-chain-vm-v1_2-go/wasmer"
+import "github.com/DharitriCore/drt-go-chain-vm-v1_2/wasmer"
 
 type GasCost struct {
 	BaseOperationCost BaseOperationCost
