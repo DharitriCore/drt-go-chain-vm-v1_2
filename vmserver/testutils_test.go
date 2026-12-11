@@ -21,7 +21,7 @@ type testContext struct {
 }
 
 func newTestContext(t *testing.T) *testContext {
-	worldID := fmt.Sprintf("%s_%d", time.Now().Format("20060102150405"), rand.Intn(100))
+	worldID := t.Name()
 
 	return &testContext{
 		t:       t,
